@@ -27,6 +27,11 @@ const Hero: React.FC = () => {
                         {heroDetails.secondaryCta.text}
                     </Link>
                 </div>
+                <p className="mt-5">
+                    <a href={heroDetails.announcement.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-sm font-medium text-foreground underline underline-offset-4 hover:text-gray-600">
+                        {heroDetails.announcement.text} →
+                    </a>
+                </p>
                 <div
                     className="relative mt-12 md:mt-16 mx-auto w-full max-w-4xl overflow-hidden rounded-3xl border border-slate-200 bg-black shadow-2xl"
                     style={{ aspectRatio: '16 / 9' }}
