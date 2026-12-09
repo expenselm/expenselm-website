@@ -98,6 +98,28 @@ export const connectGuides: IConnectGuide[] = [
         lastChecked: '2026-11-20',
     },
     {
+        slug: 'antigravity',
+        name: 'Antigravity',
+        summary: 'Google\'s agent app, IDE and command line, from one config file.',
+        signIn: 'oauth',
+        requirements: [
+            'Google Antigravity: the app, the IDE or the CLI (`agy`). They share one MCP config file, so adding ExpenseLM once makes it available in all three.',
+        ],
+        steps: [
+            { text: 'Open the MCP config file. In the **IDE**, select **…** at the top of the agent panel, then **MCP Servers → Manage MCP Servers → View raw config**. In the **app**, go to **Customizations → Installed → MCP Servers** and use **Copy Config File Path**. The file is `~/.gemini/config/mcp_config.json`.' },
+            { text: 'Add ExpenseLM under `mcpServers` and save. No client ID or key is needed: Antigravity registers itself with ExpenseLM\'s sign-in.', code: `{\n  "mcpServers": {\n    "expenselm": {\n      "serverUrl": "${MCP_SERVER_URL}"\n    }\n  }\n}` },
+            { text: 'Sign in. In the **app**, select **Authenticate** next to ExpenseLM, sign in with your ExpenseLM account in the browser, then copy the code it shows into **Enter authorization code** and select **Submit**. In the **CLI**, type `/mcp`, pick ExpenseLM (marked **[Auth Needed]**) and choose **Authenticate**.' },
+        ],
+        notes: [
+            '**From the command line**, `agy mcp add expenselm https://mcp.expenselm.ai/mcp` adds it in one step instead of editing the file.',
+            'If your file already has other servers, add the `expenselm` entry next to them, inside the same `mcpServers`.',
+            'To use ExpenseLM in one project only, put the entry in `.agents/mcp_config.json` in that project instead.',
+            'Antigravity keeps the sign-in in `~/.gemini/antigravity/mcp_oauth_tokens.json`. To disconnect, remove ExpenseLM in Antigravity, or select **Disconnect** in the ExpenseLM web app under **Settings → Connected agents**.',
+        ],
+        help: { label: 'Antigravity: MCP', url: 'https://antigravity.google/docs/mcp' },
+        lastChecked: '2026-12-09',
+    },
+    {
         slug: 'grok',
         name: 'Grok',
         summary: 'Grok on grok.com, as a custom connector. Also Grok Build.',
