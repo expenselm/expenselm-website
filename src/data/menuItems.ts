@@ -62,6 +62,7 @@ export const menuItems: IMenuItem[] = [
         ]
     },
     {
+        // The latest posts are added from Contentful in the root layout (see blogMenuItems)
         text: "Blog",
         url: "#",
         dropdown: [
@@ -69,16 +70,6 @@ export const menuItems: IMenuItem[] = [
                 text: "View All Blog Posts",
                 url: "/blog",
                 description: "Browse all blog posts"
-            },
-            {
-                text: "Introducing ExpenseLM",
-                url: "/blog/introducing-expenselm",
-                description: "Introducing ExpenseLM"
-            },
-            {
-                text: "ExpenseLM MCP Server",
-                url: "/blog/introducing-expenselm-mcp-server",
-                description: "Introducing ExpenseLM MCP Server"
             }
         ]
     }

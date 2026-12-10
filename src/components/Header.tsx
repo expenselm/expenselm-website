@@ -9,10 +9,22 @@ import { HiOutlineXMark, HiBars3 } from 'react-icons/hi2';
 import Container from './Container';
 import DropdownMenu from './DropdownMenu';
 import { siteDetails } from '@/data/siteDetails';
-import { menuItems } from '@/data/menuItems';
+import { menuItems as baseMenuItems } from '@/data/menuItems';
+import { IDropdownItem } from '@/types';
 
-const Header: React.FC = () => {
+interface HeaderProps {
+    /** The latest blog posts from Contentful, listed in the Blog menu. */
+    blogMenuItems?: IDropdownItem[];
+}
+
+const Header: React.FC<HeaderProps> = ({ blogMenuItems = [] }) => {
     const [isOpen, setIsOpen] = useState(false);
+
+    const menuItems = baseMenuItems.map(item =>
+        item.text === 'Blog' && item.dropdown
+            ? { ...item, dropdown: [...item.dropdown, ...blogMenuItems] }
+            : item
+    );
 
     const toggleMenu = () => {
         setIsOpen(!isOpen);
