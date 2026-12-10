@@ -769,6 +769,7 @@ export async function getBlogPosts(): Promise<IDocumentationPage[]> {
     try {
         const response = await client.getEntries({
             content_type: 'blogPage',
+            order: ['-sys.createdAt'], // newest first, for the blog page and the Blog menu
             include: 10, // Include up to 10 levels of linked entries and assets
         });
 
