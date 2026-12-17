@@ -82,18 +82,18 @@ export const connectGuides: IConnectGuide[] = [
     {
         slug: 'gemini',
         name: 'Gemini',
-        summary: 'The Gemini app, as a custom connected app.',
+        summary: 'The Gemini app and Gemini agent, as a custom connected app.',
         signIn: 'oauth',
         requirements: [
             'A personal Google Account (work and school accounts aren\'t supported yet), with Gemini\'s activity history turned on.',
-            '**Google\'s help page still lists custom apps for the US only, but they are reaching accounts elsewhere:** we connected ExpenseLM with a Hong Kong account on 17 December 2026. If you don\'t see **Custom apps** under Connected Apps, the feature hasn\'t reached your account yet.',
+            '**Google\'s help page still lists custom apps for the US only, but they are reaching accounts elsewhere:** we connected ExpenseLM with a Hong Kong account on 17 December 2026, and used it from Gemini agent on desktop and mobile. If you don\'t see **Custom apps** under Connected Apps, the feature hasn\'t reached your account yet.',
             'You add the app on the web (gemini.google.com); once added, it also works in the Gemini mobile app.',
         ],
         steps: [
             { text: 'On gemini.google.com, open **Settings → Connected Apps** (if you don\'t see it, look under **Personal Intelligence**).' },
             { text: 'Under **Custom apps**, choose **Add a custom app**, paste the server address, then select **Next**. No client ID or key is needed.', code: MCP_SERVER_URL },
             { text: 'Sign in with your ExpenseLM account when the browser opens, and approve the connection.' },
-            { text: 'In a chat, type **@** and pick ExpenseLM, then ask about your expenses.' },
+            { text: 'Ask about your expenses. In a chat, type **@** and pick ExpenseLM. **Gemini agent** (the Agent tab) can use it too, on the web and in the mobile app.' },
         ],
         notes: [
             'To disconnect, turn ExpenseLM off under **Settings → Connected Apps → Custom apps**, or select **Disconnect** in the ExpenseLM web app under **Settings → Connected agents**.',
