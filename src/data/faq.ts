@@ -11,6 +11,10 @@ export const faqs: IFAQ[] = [
         answer: 'No. You can capture receipts, browse and edit expenses, and see statistics in the web app and the iOS and Android apps. An assistant adds questions in plain language on top.',
     },
     {
+        question: 'Can I email my receipts?',
+        answer: 'Yes, on every plan. Find your own receipt address in the web app under Settings → Email receipts, and forward receipt emails to it. Photos, PDFs, HTML files and receipts written in the email all work. See expenselm.ai/help/email-receipts.',
+    },
+    {
         question: `Is ${siteDetails.siteName}'s free tier always free?`,
         answer: 'Yes. The free tier is always free and includes 300 receipt extractions a month and unlimited expenses.',
     },
