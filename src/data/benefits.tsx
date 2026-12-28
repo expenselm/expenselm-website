@@ -1,12 +1,17 @@
-import { TbCamera, TbLanguage, TbListCheck, TbPlugConnected, TbCurrencyDollar, TbCategory, TbLock, TbKey, TbShieldCheck } from "react-icons/tb";
+import { TbCamera, TbMail, TbLanguage, TbListCheck, TbPlugConnected, TbCurrencyDollar, TbCategory, TbLock, TbKey, TbShieldCheck } from "react-icons/tb";
 
 import { IBenefit } from "@/types"
 
 export const benefits: IBenefit[] = [
     {
         title: "Capture receipts in seconds",
-        description: "Take a photo in the app, upload one on the web, or hand a receipt straight to your assistant. ExpenseLM reads it for you.",
+        description: "Take a photo in the app, upload one on the web, forward a receipt email, or hand a receipt straight to your assistant. ExpenseLM reads it for you.",
         bullets: [
+            {
+                title: "Forward receipt emails",
+                description: "Every account has its own receipt address. Forward the email for a ride, flight or subscription, and get a reply with what was filed.",
+                icon: <TbMail size={26} />
+            },
             {
                 title: "Item-level detail",
                 description: "Shop, date, line items and totals, with a category picked from a fixed list, ready to search later.",

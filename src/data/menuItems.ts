@@ -35,6 +35,11 @@ export const menuItems: IMenuItem[] = [
                 description: "Browse all help articles"
             },
             {
+                text: "Email Your Receipts",
+                url: "/help/email-receipts",
+                description: "Forward receipt emails to ExpenseLM"
+            },
+            {
                 text: "Expense Analytics with AI",
                 url: "/help/expense-analytics-with-ai",
                 description: "Expense Analytics with your AI assistant via MCP"
